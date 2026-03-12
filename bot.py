@@ -2,7 +2,7 @@ from telethon import TelegramClient, events
 
 # Telegram API details
 api_id = 6339346924
-api_hash = "7676286154:AAEJ32BhL7TInN5h1HnsToVctiEVYIljvQQ"
+api_hash = "bc431c103a0b4404875196451c2a44ea"
 
 # Telegram group username
 group = "tc1minute"
